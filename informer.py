@@ -25,11 +25,12 @@ curl -s -o /dev/null -X POST http://127.0.0.1:3000/send_private_msg \
 定义方法publish_info负责推送，该类只暴露publish_info方法，如果涉及其他方法以及字段，均需要以`_`开头进行私有化
 """
 
+import json
+import os
 from dataclasses import dataclass
 from datetime import datetime
-import json
+
 import requests
-import os
 
 
 @dataclass

@@ -2,10 +2,11 @@
 Module for reading course schedule information from HTML file
 """
 
-from dataclasses import dataclass
-from typing import List
 import os
 import re
+from dataclasses import dataclass
+from typing import List
+
 from bs4 import BeautifulSoup
 
 
