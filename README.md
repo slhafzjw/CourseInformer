@@ -99,9 +99,8 @@ pip install beautifulsoup4 requests
 ### 运行系统
 
 ```bash
-# 激活虚拟环境
-source .venv/bin/activate
-
+# 从requirements.txt中下载对应库
+pip install -r requirements.txt
 # 启动课程通知系统
 python main.py
 ```
